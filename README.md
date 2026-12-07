@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.fighterapi.com/v1/<tool>, JSON i
 ## FighterAPI at a glance
 
 - UFC and MMA data and odds API: UFC fights since 2000, plus PFL and Bellator: results, round stats, fighters and odds. REST and MCP.
-- 11 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
+- 12 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.fighterapi.com/mcp?key=YOUR_API_KEY (or the key in an `x-api-key` header; Claude and ChatGPT connect with a sign-in instead)
 - REST: POST https://mcp.fighterapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -44,7 +44,7 @@ Every tool works the same way: POST https://mcp.fighterapi.com/v1/<tool>, JSON i
 
 | Credits | Tools |
 | --- | --- |
-| 1 | list_events, search_fighters |
+| 1 | list_events, search_fighters, get_data_status |
 | 2 | get_event, get_schedule, get_ratings |
 | 5 | get_fight, get_fighter, get_fighter_fights, get_leaders, get_odds |
 | 10 | get_line_movement |
@@ -194,7 +194,7 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 - **Google Sheets:** `=SDHQ("fighterapi","list_events")` fills a live table: https://sportsdatahq.com/sheets?utm_source=github&utm_medium=readme&utm_campaign=fighterapi-mcp
 - **REST:** `POST https://mcp.fighterapi.com/v1/<tool>` with an `x-api-key` header: https://fighterapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=fighterapi-mcp
 
-## Tools (11)
+## Tools (12)
 
 | Tool | What it returns |
 |------|-----------------|
@@ -209,6 +209,7 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 | `get_leaders` | Career leaderboards from every fight's stat sheet |
 | `get_odds` | Opening, closing and current moneylines by sportsbook for a fight (5) or a card (10) |
 | `get_line_movement` | Snapshots of each posted line before a fight |
+| `get_data_status` | How fresh each dataset is: last updated, update cadence and status |
 
 Leagues: mma (default, UFC), pfl, bellator (pass `league` to any tool).
 
