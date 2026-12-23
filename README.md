@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.fighterapi.com/v1/<tool>, JSON i
 ## FighterAPI at a glance
 
 - UFC and MMA data and odds API: UFC fights since 2000, plus PFL and Bellator: results, round stats, fighters and odds. REST and MCP.
-- 12 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
+- 13 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.fighterapi.com/mcp (sign in when your client asks; no key needed)
 - REST: POST https://mcp.fighterapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -47,7 +47,7 @@ Every tool works the same way: POST https://mcp.fighterapi.com/v1/<tool>, JSON i
 | 1 | list_events, search_fighters, get_data_status |
 | 2 | get_event, get_schedule, get_ratings |
 | 5 | get_fight, get_fighter, get_fighter_fights, get_leaders, get_odds |
-| 10 | get_line_movement |
+| 10 | get_line_movement, get_slate |
 
 - get_odds: 5 credits a call, 10 for its bulk form (a whole day, card or league).
 
